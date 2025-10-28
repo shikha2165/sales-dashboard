@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+.ipynb_checkpoints/
+
+# Data & large files
+data/
+*.pbix
+*.sqlite
+*.db
+
+# VS Code
+.vscode/
+
+# System junk
+.DS_Store
+Thumbs.db
+
